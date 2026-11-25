@@ -1,0 +1,10 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["989VHH29Y5.com.igorgorelik.wiseshelf", "989VHH29Y5.com.igorgorelik.wiseshelf.mac"],
+        "components": [{ "/": "/wiseshelf-app/b/*", "comment": "Wiseshelf book links" }]
+      }
+    ]
+  }
+}
