@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.igorgorelik.waythread",
+      "sha256_cert_fingerprints": [
+        "1B:F3:3B:CC:33:41:96:13:4A:BB:4B:EB:39:49:B9:E1:04:F6:04:DE:99:DC:7A:96:C7:B9:26:7E:1D:E5:7A:4B"
+      ]
+    }
+  }
+]
