@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ru" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Поддержка — Нить</title>
+<meta name="description" content="Путеводитель по готовому плану дня на iPhone и Apple Watch.">
+<link rel="icon" href="icon.png"><link rel="apple-touch-icon" href="icon.png"><link rel="alternate" hreflang="en" href="support.html"><link rel="alternate" hreflang="ru" href="support-ru.html"><link rel="alternate" hreflang="he" href="support-he.html">
+<style>:root{color-scheme:light dark;--bg:#f4f8f7;--card:#fff;--ink:#18201f;--muted:#5b6866;--accent:#006b60;--line:#d8e3e0;--gold:#c8902e;--head:#0b3f3b;--pill:#006b60;--pillink:#fff}
+@media (prefers-color-scheme:dark){:root{--bg:#101614;--card:#18211f;--ink:#e7efed;--muted:#9aa9a6;--accent:#5fd0bf;--line:#26332f;--gold:#e0b25a;--head:#f1f7f5;--pill:#5fd0bf;--pillink:#0b1f1c}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+main{max-width:860px;margin:0 auto;padding:16px 16px 48px}
+h1,h2,h3{color:var(--head);line-height:1.2;letter-spacing:-.01em}
+h1{font-size:2.1rem;font-weight:800;margin:.2em 0}h2{font-size:1.4rem;font-weight:800;margin:1.8em 0 .5em}h3{font-size:1.1rem;margin:1.4em 0 .4em}
+a{color:var(--accent);overflow-wrap:anywhere}p,ul,ol{margin:.5em 0}ul,ol{padding-inline-start:1.3em}li{margin:.3em 0}
+code{font-size:.88em;background:var(--card);border:1px solid var(--line);border-radius:6px;padding:0 4px;overflow-wrap:anywhere}
+.top{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:8px}
+.nav{display:flex;flex-wrap:wrap;gap:4px 14px}.nav a{text-decoration:none;font-weight:600}.nav a[aria-current]{color:var(--ink)}
+.pills{display:flex;gap:4px}.pills a{font-size:.9rem;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:3px 12px;text-decoration:none}
+.pills a[aria-current]{background:var(--pill);color:var(--pillink);border-color:var(--pill);font-weight:700}
+.hero{display:flex;gap:18px;align-items:center;margin:22px 0 10px}.hero img{width:104px;height:104px;border-radius:24px;flex:none}
+.tag{color:var(--muted);margin:0;font-size:1.1rem}
+.badge{display:inline-flex;align-items:center;gap:10px;background:#000;color:#fff;text-decoration:none;border-radius:12px;padding:9px 18px;margin:14px 0 4px;border:1px solid #555}
+.badge svg{width:22px;height:22px;fill:#fff}.badge b{font-size:1.05rem}.badge span{font-size:.8rem;background:var(--gold);color:#1b1306;border-radius:999px;padding:1px 9px;font-weight:700}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin-top:22px}
+.card{display:block;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px;text-decoration:none;color:var(--ink)}
+.card h3{margin:0 0 .3em;color:var(--accent)}.card p{margin:0;color:var(--muted);font-size:.95rem}
+.note{color:var(--muted);font-size:.93rem}
+.btn{display:inline-block;background:var(--pill);color:var(--pillink);font-weight:700;text-decoration:none;border-radius:999px;padding:11px 22px;margin:8px 0}
+.warn{border-inline-start:4px solid var(--gold);background:var(--card);padding:10px 14px;border-radius:8px}
+.toc{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 20px;margin:14px 0 24px}.toc ul{margin:6px 0}.toc li{margin:3px 0}
+.guide h2{margin-top:44px;padding-top:14px;border-top:1px solid var(--line)}
+figure{margin:18px 0;text-align:center}figure img{max-width:100%;height:auto;border-radius:28px;border:1px solid var(--line)}
+figure img.phone{width:340px}figure img.watch{width:211px;border-radius:44px}figcaption{color:var(--muted);font-size:.88rem;margin-top:6px}
+.miss{border:2px dashed var(--muted);padding:30px;color:var(--muted);border-radius:14px}
+html[data-dev=iphone] .dev:not([data-devs~=iphone]),html[data-dev=watch] .dev:not([data-devs~=watch]){display:none}
+html[data-dev=iphone] .pills a[data-d=iphone],html[data-dev=watch] .pills a[data-d=watch]{background:var(--pill);color:var(--pillink);border-color:var(--pill);font-weight:700}
+.faq p{margin:.9em 0}
+footer{margin-top:40px;padding-top:14px;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}
+@media (max-width:520px){h1{font-size:1.6rem}.hero img{width:76px;height:76px;border-radius:18px}figure img.phone{width:300px}}
+</style>
+</head>
+<body>
+<main>
+<div class="top"><nav class="nav"><a href="ru/">Главная</a><a href="guide/ru/">Руководство</a><a href="privacy-ru.html">Приватность</a><a href="support-ru.html" aria-current=page>Поддержка</a></nav><div class="pills langs" role="group" aria-label="Language"><a href="support.html" hreflang="en" lang="en">EN</a><a href="support-ru.html" hreflang="ru" lang="ru" aria-current=true>RU</a><a href="support-he.html" hreflang="he" lang="he">עב</a></div></div>
+<h1>Поддержка</h1><p>Ниже — ответы на частые вопросы; полное руководство — <a href="guide/ru/">здесь</a>.</p><h2>Сообщить о проблеме</h2><p>Проблемы и идеи собираются в GitHub Issues (нужна бесплатная учётная запись GitHub). Напишите, пожалуйста, модели iPhone и Apple Watch, версии iOS / watchOS и версию Нити («Настройки» → «О приложении»), что вы делали и чего ожидали.</p><p class="warn">Записи там видны всем. Не пишите личные данные, адреса, ключи API и планы, которые хотите сохранить в тайне.</p><p><a class="btn" href="https://github.com/IgorGorelik/IgorGorelik.github.io/issues/new?labels=waythread&amp;title=Waythread%3A%20">Сообщить о проблеме на GitHub</a></p><p class="note"><a href="https://github.com/IgorGorelik/IgorGorelik.github.io/issues?q=label%3Awaythread">Уже известные проблемы</a></p><h2>Частые вопросы</h2><div class="faq"><p><b>Нить пишет «Не похоже на план дня: не нашлось остановок со временем.»</b> В тексте нет времени у остановок. Попросите Claude ответить страницей со скрытым блоком плана или блоком JSON. Проще всего — запрос «Через чат» из самой Нити: он уже это просит.</p><p><b>«Страница Claude не отдала план».</b> Откройте страницу в Claude, нажмите «Скопировать» и вставьте в Нить кнопкой «Вставить».</p><p><b>«План в более новом формате (…). Обновите Нить.»</b> План составлен для более новой версии. Обновите Нить в App Store.</p><p><b>У точки знак вопроса.</b> У неё был только адрес. Долгое нажатие на точку → «Проверить точку», поставьте метку и нажмите «Точка верна».</p><p><b>Не видно Live Activity.</b> Live Activity появляется только после «Начать день». Проверьте, что Live Activities для Нити включены в настройках iPhone.</p><p><b>Часы пишут «Начните день на iPhone».</b> Нажмите «Начать день» на iPhone. Часы получают день только от него.</p><p><b>Голоса не слышно.</b> На экране «Идём» нажмите «Голос включить» и проверьте громкость.</p><p><b>Маршрут не строится.</b> Без сети Нить ведёт по маршрутам, посчитанным заранее. Перед днём откройте «…» → «Без сети» → «Подготовить сейчас», пока есть интернет, и скачайте офлайн-карту города в Apple Maps.</p><p><b>Событие не появилось в календаре.</b> Откройте «Настройки» → «Календарь» и посмотрите строку состояния. Если там «Нет доступа к календарю», нажмите «Открыть настройки» и разрешите доступ. Событие, удалённое вручную, Нить не создаёт снова, пока у дня не сменится дата. У задумок событий нет.</p><p><b>Передвинул событие в календаре, а оно вернулось.</b> План главный: время меняется в Нити, в редакторе дня.</p><p><b>Claude не отвечает.</b> «Ключа Claude нет» — добавьте ключ в «Настройки» → «Claude» или спросите «Через чат». «Лимит Claude на месяц исчерпан» — поднимите «Лимит в месяц» или спросите через чат. «Anthropic не принимает ключ Claude» — проверьте ключ в консоли Anthropic.</p><p><b>Google не принял ключ.</b> Проверьте, что в Google Cloud включён «Places API (New)» и подключена оплата.</p><p><b>Как удалить день?</b> Долгое нажатие на обложку → «Удалить». День удаляется сразу, вместе с отметками, заметками и фото дня. Снимки, сделанные камерой из Нити, остаются в приложении «Фото». Если удалить Нить с iPhone, пропадут все дни.</p></div>
+<footer><p>Нить · Игорь Горелик, 2026</p></footer>
+</main>
+<script>(function(){var L=document.documentElement.lang,a=document.querySelectorAll('.langs a');
+for(var i=0;i<a.length;i++)a[i].addEventListener('click',function(){try{localStorage.setItem('lang',this.getAttribute('hreflang'))}catch(e){}});
+var auto=document.documentElement.getAttribute('data-auto');if(!auto||L!=='en')return;var s=null;try{s=localStorage.getItem('lang')}catch(e){}
+var n=(navigator.language||'en').slice(0,2).toLowerCase();if(n==='iw')n='he';var w=s||n;
+if(w!=='en'){for(var j=0;j<a.length;j++)if(a[j].getAttribute('hreflang')===w){location.replace(a[j].href+location.hash);return}}})();</script>
+</body>
+</html>
