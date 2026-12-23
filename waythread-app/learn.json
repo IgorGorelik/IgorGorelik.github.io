@@ -1,0 +1,206 @@
+{
+ "format": "learn/1",
+ "build": 3,
+ "film": {
+  "en": 488.2,
+  "ru": 482.1,
+  "he": 462.4
+ },
+ "chapters": [
+  {
+   "id": "meet",
+   "title": {
+    "en": "Meet Waythread",
+    "ru": "Знакомство с Нитью",
+    "he": "מכירים את חוט"
+   },
+   "seconds": {
+    "en": 24.7,
+    "ru": 24.1,
+    "he": 23.7
+   },
+   "start": {
+    "en": 8.9,
+    "ru": 9.8,
+    "he": 8.1
+   },
+   "sections": [
+    "home"
+   ]
+  },
+  {
+   "id": "setup",
+   "title": {
+    "en": "Set it up once",
+    "ru": "Настройте один раз",
+    "he": "מגדירים פעם אחת"
+   },
+   "seconds": {
+    "en": 52.5,
+    "ru": 53.6,
+    "he": 54.1
+   },
+   "start": {
+    "en": 33.6,
+    "ru": 33.9,
+    "he": 31.8
+   },
+   "sections": [
+    "settings"
+   ]
+  },
+  {
+   "id": "build",
+   "title": {
+    "en": "Build a day",
+    "ru": "Соберите день",
+    "he": "בונים יום"
+   },
+   "seconds": {
+    "en": 94.0,
+    "ru": 88.1,
+    "he": 87.5
+   },
+   "start": {
+    "en": 86.1,
+    "ru": 87.5,
+    "he": 85.9
+   },
+   "sections": [
+    "editor",
+    "get-a-day"
+   ]
+  },
+  {
+   "id": "bring",
+   "title": {
+    "en": "Or bring a plan",
+    "ru": "Или возьмите готовый план",
+    "he": "או מביאים תוכנית"
+   },
+   "seconds": {
+    "en": 63.2,
+    "ru": 58.1,
+    "he": 55.2
+   },
+   "start": {
+    "en": 180.1,
+    "ru": 175.6,
+    "he": 173.4
+   },
+   "sections": [
+    "get-a-day",
+    "claude"
+   ]
+  },
+  {
+   "id": "walk",
+   "title": {
+    "en": "Walk it",
+    "ru": "В путь",
+    "he": "יוצאים לדרך"
+   },
+   "seconds": {
+    "en": 57.0,
+    "ru": 54.4,
+    "he": 52.7
+   },
+   "start": {
+    "en": 243.3,
+    "ru": 233.7,
+    "he": 228.6
+   },
+   "sections": [
+    "walk",
+    "stop-card",
+    "start-day"
+   ]
+  },
+  {
+   "id": "wrist",
+   "title": {
+    "en": "On your wrist",
+    "ru": "На руке",
+    "he": "על היד"
+   },
+   "seconds": {
+    "en": 33.7,
+    "ru": 32.3,
+    "he": 31.5
+   },
+   "start": {
+    "en": 300.3,
+    "ru": 288.1,
+    "he": 281.4
+   },
+   "sections": [
+    "apple-watch"
+   ],
+   "device": "watch"
+  },
+  {
+   "id": "car",
+   "title": {
+    "en": "By car, and offline",
+    "ru": "На машине и без сети",
+    "he": "ברכב ובלי רשת"
+   },
+   "seconds": {
+    "en": 45.0,
+    "ru": 47.9,
+    "he": 42.9
+   },
+   "start": {
+    "en": 334.0,
+    "ru": 320.4,
+    "he": 312.8
+   },
+   "sections": [
+    "parking",
+    "offline"
+   ]
+  },
+  {
+   "id": "share",
+   "title": {
+    "en": "Share it",
+    "ru": "Поделитесь днём",
+    "he": "משתפים את היום"
+   },
+   "seconds": {
+    "en": 57.7,
+    "ru": 62.1,
+    "he": 56.1
+   },
+   "start": {
+    "en": 379.0,
+    "ru": 368.3,
+    "he": 355.8
+   },
+   "sections": [
+    "send-a-day"
+   ]
+  },
+  {
+   "id": "finish",
+   "title": {
+    "en": "Day complete",
+    "ru": "День пройден",
+    "he": "היום הושלם"
+   },
+   "seconds": {
+    "en": 51.5,
+    "ru": 51.7,
+    "he": 50.5
+   },
+   "start": {
+    "en": 436.7,
+    "ru": 430.3,
+    "he": 411.9
+   },
+   "sections": [
+    "day-recap"
+   ]
+  }
+ ]
+}
