@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="tr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Destek — Waythread</title>
+<meta name="description" content="Hazır gün planınız için rehber: iPhone’da ve Apple Watch’ta.">
+<link rel="icon" href="icon.png"><link rel="apple-touch-icon" href="icon.png"><link rel="alternate" hreflang="en" href="support.html"><link rel="alternate" hreflang="ar" href="support-ar.html"><link rel="alternate" hreflang="de" href="support-de.html"><link rel="alternate" hreflang="es" href="support-es.html"><link rel="alternate" hreflang="fr" href="support-fr.html"><link rel="alternate" hreflang="he" href="support-he.html"><link rel="alternate" hreflang="pt-BR" href="support-pt-BR.html"><link rel="alternate" hreflang="ru" href="support-ru.html"><link rel="alternate" hreflang="tr" href="support-tr.html"><link rel="alternate" hreflang="uk" href="support-uk.html">
+<style>:root{color-scheme:light dark;--bg:#f4f8f7;--card:#fff;--ink:#18201f;--muted:#5b6866;--accent:#006b60;--line:#d8e3e0;--gold:#c8902e;--head:#0b3f3b;--pill:#006b60;--pillink:#fff}
+@media (prefers-color-scheme:dark){:root{--bg:#101614;--card:#18211f;--ink:#e7efed;--muted:#9aa9a6;--accent:#5fd0bf;--line:#26332f;--gold:#e0b25a;--head:#f1f7f5;--pill:#5fd0bf;--pillink:#0b1f1c}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+main{max-width:860px;margin:0 auto;padding:16px 16px 48px}
+h1,h2,h3{color:var(--head);line-height:1.2;letter-spacing:-.01em}
+h1{font-size:2.1rem;font-weight:800;margin:.2em 0}h2{font-size:1.4rem;font-weight:800;margin:1.8em 0 .5em}h3{font-size:1.1rem;margin:1.4em 0 .4em}
+a{color:var(--accent);overflow-wrap:anywhere}p,ul,ol{margin:.5em 0}ul,ol{padding-inline-start:1.3em}li{margin:.3em 0}
+code{font-size:.88em;background:var(--card);border:1px solid var(--line);border-radius:6px;padding:0 4px;overflow-wrap:anywhere}
+.top{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:8px}
+.nav{display:flex;flex-wrap:wrap;gap:4px 14px}.nav a{text-decoration:none;font-weight:600}.nav a[aria-current]{color:var(--ink)}
+.langs{position:relative;margin-inline-start:auto}.langs summary{cursor:pointer;font-size:.9rem;font-weight:600;border:1px solid var(--line);border-radius:999px;padding:4px 14px;list-style:none}.langs summary::-webkit-details-marker{display:none}.langs summary::after{content:"";display:inline-block;width:6px;height:6px;margin-inline-start:8px;border:solid var(--muted);border-width:0 2px 2px 0;transform:translateY(-3px) rotate(45deg)}
+.langs div{position:absolute;inset-inline-end:0;z-index:5;margin-top:6px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:6px;box-shadow:0 8px 24px #0003;min-width:190px}.langs a{display:block;padding:7px 12px;border-radius:9px;color:var(--ink);text-decoration:none}.langs a[aria-current]{background:var(--pill);color:var(--pillink);font-weight:700}
+html[lang=ar] :is(h1,h2,h3){letter-spacing:0}
+.pills{display:flex;gap:4px}.pills a{font-size:.9rem;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:3px 12px;text-decoration:none}
+.pills a[aria-current]{background:var(--pill);color:var(--pillink);border-color:var(--pill);font-weight:700}
+.hero{display:flex;gap:18px;align-items:center;margin:22px 0 10px}.hero img{width:104px;height:104px;border-radius:24px;flex:none}
+.tag{color:var(--muted);margin:0;font-size:1.1rem}
+.badge{display:inline-flex;align-items:center;gap:10px;background:#000;color:#fff;text-decoration:none;border-radius:12px;padding:9px 18px;margin:14px 0 4px;border:1px solid #555}
+.badge svg{width:22px;height:22px;fill:#fff}.badge b{font-size:1.05rem}.badge span{font-size:.8rem;background:var(--gold);color:#1b1306;border-radius:999px;padding:1px 9px;font-weight:700}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin-top:22px}
+.card{display:block;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px;text-decoration:none;color:var(--ink)}
+.card h3{margin:0 0 .3em;color:var(--accent)}.card p{margin:0;color:var(--muted);font-size:.95rem}
+.note{color:var(--muted);font-size:.93rem}
+.btn{display:inline-block;background:var(--pill);color:var(--pillink);font-weight:700;text-decoration:none;border-radius:999px;padding:11px 22px;margin:8px 0}
+.warn{border-inline-start:4px solid var(--gold);background:var(--card);padding:10px 14px;border-radius:8px}
+.toc{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 20px;margin:14px 0 24px}.toc ul{margin:6px 0}.toc li{margin:3px 0}
+.guide h2{margin-top:44px;padding-top:14px;border-top:1px solid var(--line)}
+figure{margin:18px 0;text-align:center}figure img{max-width:100%;height:auto;border-radius:28px;border:1px solid var(--line)}
+figure img.phone{width:340px}figure img.watch{width:211px;border-radius:44px}figcaption{color:var(--muted);font-size:.88rem;margin-top:6px}
+.miss{border:2px dashed var(--muted);padding:30px;color:var(--muted);border-radius:14px}
+html[data-dev=iphone] .dev:not([data-devs~=iphone]),html[data-dev=watch] .dev:not([data-devs~=watch]){display:none}
+html[data-dev=iphone] .pills a[data-d=iphone],html[data-dev=watch] .pills a[data-d=watch]{background:var(--pill);color:var(--pillink);border-color:var(--pill);font-weight:700}
+.faq p{margin:.9em 0}
+.film{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:10px;margin:14px 0 20px;max-width:560px}.film video{display:block;width:100%;aspect-ratio:16/9;border-radius:11px;background:#f3ecdf}
+.film p{display:flex;justify-content:space-between;gap:12px;margin:8px 6px 2px}.film span{color:var(--muted);font-variant-numeric:tabular-nums}
+.film ol{margin:6px 0 4px;font-size:.95rem}.film button{font:inherit;color:var(--accent);background:none;border:0;padding:4px 0;cursor:pointer;text-align:start}
+.film.whole{max-width:none}h2,h3,a.at{scroll-margin-top:12px}
+html.app .top,html.app footer{display:none}
+footer{margin-top:40px;padding-top:14px;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}
+@media (max-width:520px){h1{font-size:1.6rem}.hero img{width:76px;height:76px;border-radius:18px}figure img.phone{width:300px}}
+</style>
+</head>
+<body>
+<main>
+<div class="top"><nav class="nav"><a href="tr/">Ana sayfa</a><a href="guide/tr/">Kılavuz</a><a href="privacy-tr.html">Gizlilik</a><a href="support-tr.html" aria-current=page>Destek</a></nav><details class="langs"><summary>Türkçe</summary><div><a href="support.html" hreflang="en" lang="en">English</a><a href="support-ar.html" hreflang="ar" lang="ar">العربية</a><a href="support-de.html" hreflang="de" lang="de">Deutsch</a><a href="support-es.html" hreflang="es" lang="es">Español</a><a href="support-fr.html" hreflang="fr" lang="fr">Français</a><a href="support-he.html" hreflang="he" lang="he">עברית</a><a href="support-pt-BR.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a href="support-ru.html" hreflang="ru" lang="ru">Русский</a><a href="support-tr.html" hreflang="tr" lang="tr" aria-current=true>Türkçe</a><a href="support-uk.html" hreflang="uk" lang="uk">Українська</a></div></details></div>
+<h1>Destek</h1><p>En sık sorulan soruların yanıtları aşağıda; kılavuzun tamamı <a href="guide/tr/">burada</a>.</p><h2>Sorun bildir</h2><p>Sorunlar ve fikirler GitHub Issues’ta toplanır (ücretsiz bir GitHub hesabı gerekir). Lütfen iPhone ve Apple Watch modellerinizi, iOS / watchOS sürümlerini, Waythread sürümünü (“Ayarlar” → “Hakkında”), ne yaptığınızı ve ne beklediğinizi yazın.</p><p class="warn">Buradaki kayıtlar herkese açıktır. Kişisel bilgilerinizi, adresleri, API anahtarlarını veya gizli kalmasını istediğiniz planları yazmayın.</p><p><a class="btn" href="https://github.com/IgorGorelik/IgorGorelik.github.io/issues/new?labels=waythread&amp;title=Waythread%3A%20">GitHub’da sorun bildir</a></p><p class="note"><a href="https://github.com/IgorGorelik/IgorGorelik.github.io/issues?q=label%3Awaythread">Daha önce bildirilen sorunlar</a></p><h2>Sık sorulan sorular</h2><div class="faq"><p><b>Waythread “Bu bir gün planına benzemiyor: saatli durak bulunamadı.” diyor.</b> Metindeki durakların saati yok. Claude’dan gizli plan bloğu olan bir sayfayla veya JSON bloğuyla yanıtlamasını isteyin. En kolayı Waythread’in kendi “Sohbet üzerinden” isteğidir: bunu zaten ister.</p><p><b>“Claude sayfasından plan alınamadı”.</b> Sayfayı Claude’da açın, “Copy” düğmesine dokunun ve “Yapıştır” düğmesiyle Waythread’e yapıştırın.</p><p><b>“Plan daha yeni bir biçimde (…). Waythread’i güncelleyin.”</b> Plan daha yeni bir sürüm için hazırlanmış. Waythread’i App Store’da güncelleyin.</p><p><b>Bir durakta soru işareti var.</b> Yalnızca adresle gelmiştir. Durağa basılı tutun → “Yeri kontrol et”, iğneyi yerleştirip “Yer doğru” düğmesine dokunun.</p><p><b>Canlı Etkinlik’i görmüyorum.</b> Canlı Etkinlik yalnızca “Günü başlat” düğmesinden sonra görünür. iPhone’un ayarlarında Waythread için Canlı Etkinlikler’in açık olduğunu kontrol edin.</p><p><b>Saatte “Günü iPhone’da başlatın” yazıyor.</b> iPhone’da “Günü başlat” düğmesine dokunun. Saat günü yalnızca ondan alır.</p><p><b>“Gün tamamlandı” açılmadı.</b> Yalnızca bir kez ve en az iki durağa uğradıysanız kendiliğinden açılır. Günün “…” menüsünden açın → “Günün özeti”.</p><p><b>Sesi duymuyorum.</b> “Gidelim” ekranında “Sesi aç” düğmesine dokunun ve ses düzeyini kontrol edin.</p><p><b>Rota oluşmuyor.</b> Bağlantı yokken Waythread önceden hesaplanmış rotaları izler. Günden önce, çevrimiçiyken “…” → “Çevrimdışı” → “Şimdi hazırla” yolunu izleyin ve Apple Harita’da şehrin çevrimdışı haritasını indirin.</p><p><b>Etkinlik takvimde görünmedi.</b> “Ayarlar” → “Takvim” bölümünü açıp durum satırına bakın. “Takvime erişim yok” yazıyorsa “Ayarlar’ı aç” düğmesine dokunup erişime izin verin. Waythread, elle sildiğiniz etkinliği günün tarihi değişene kadar yeniden oluşturmaz. Fikirlerin etkinliği olmaz.</p><p><b>Etkinliği takvimde taşıdım, geri döndü.</b> Önce plan gelir: saati Waythread’de, gün düzenleyicisinde değiştirin.</p><p><b>Claude yanıt vermiyor.</b> “Claude anahtarı yok” — “Ayarlar” → “Claude” bölümünde anahtar ekleyin veya “Sohbet üzerinden” sorun. “Aylık Claude sınırı (…) doldu” — “Aylık sınır” değerini yükseltin veya sohbet üzerinden sorun. “Anthropic, Claude anahtarını kabul etmiyor” — anahtarı Anthropic Console’da kontrol edin.</p><p><b>Google anahtarı kabul etmedi.</b> Google Cloud’da “Places API (New)” hizmetinin etkin ve faturalandırmanın bağlı olduğunu kontrol edin.</p><p><b>Bir günü nasıl silerim?</b> Kapağına basılı tutun → “Sil”. Waythread bir kez daha sorar, sonra günü işaretleri, notları ve fotoğraflarıyla birlikte siler. Waythread’den kamerayla çekilen fotoğraflar Fotoğraflar uygulamasında kalır. Waythread’i iPhone’dan silerseniz tüm günleriniz de gider.</p></div>
+<footer><p>Waythread · Igor Gorelik, 2026</p></footer>
+</main>
+<script>(function(){if(/[?&]app=1/.test(location.search)){document.documentElement.classList.add('app');document.documentElement.removeAttribute('data-auto')}var L=document.documentElement.lang,a=document.querySelectorAll('.langs a');
+for(var i=0;i<a.length;i++)a[i].addEventListener('click',function(){try{localStorage.setItem('lang',this.getAttribute('hreflang'))}catch(e){}});
+var auto=document.documentElement.getAttribute('data-auto');if(!auto||L!=='en')return;var s=null;try{s=localStorage.getItem('lang')}catch(e){}
+var n=(navigator.language||'en').slice(0,2).toLowerCase();if(n==='iw')n='he';if(n==='pt')n='pt-BR';var w=s||n;
+if(w!=='en'){for(var j=0;j<a.length;j++)if(a[j].getAttribute('hreflang')===w){location.replace(a[j].href+location.hash);return}}})();</script>
+</body>
+</html>

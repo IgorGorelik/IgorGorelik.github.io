@@ -12,7 +12,15 @@
    "title": {
     "en": "Meet Waythread",
     "ru": "Знакомство с Нитью",
-    "he": "מכירים את חוט"
+    "he": "מכירים את חוט",
+    "ar": "تعرّف على Waythread",
+    "tr": "Waythread ile tanışın",
+    "uk": "Знайомство з Waythread",
+    "de": "Lerne Waythread kennen",
+    "es": "Conoce Waythread",
+    "es-MX": "Conoce Waythread",
+    "fr": "Découvrir Waythread",
+    "pt-BR": "Conheça o Waythread"
    },
    "seconds": {
     "en": 24.7,
@@ -33,7 +41,15 @@
    "title": {
     "en": "Set it up once",
     "ru": "Настройте один раз",
-    "he": "מגדירים פעם אחת"
+    "he": "מגדירים פעם אחת",
+    "ar": "إعداد لمرة واحدة",
+    "tr": "Bir kez ayarlayın",
+    "uk": "Налаштуйте один раз",
+    "de": "Einmal einrichten",
+    "es": "Configúralo una vez",
+    "es-MX": "Configúralo una vez",
+    "fr": "À régler une seule fois",
+    "pt-BR": "Configure uma vez"
    },
    "seconds": {
     "en": 52.5,
@@ -54,7 +70,15 @@
    "title": {
     "en": "Build a day",
     "ru": "Соберите день",
-    "he": "בונים יום"
+    "he": "בונים יום",
+    "ar": "إنشاء يوم",
+    "tr": "Bir gün oluşturun",
+    "uk": "Складіть день",
+    "de": "Tag erstellen",
+    "es": "Crea un día",
+    "es-MX": "Crea un día",
+    "fr": "Créer une journée",
+    "pt-BR": "Monte um dia"
    },
    "seconds": {
     "en": 94.0,
@@ -76,7 +100,15 @@
    "title": {
     "en": "Or bring a plan",
     "ru": "Или возьмите готовый план",
-    "he": "או מביאים תוכנית"
+    "he": "או מביאים תוכנית",
+    "ar": "أو خطة جاهزة",
+    "tr": "Veya hazır plan getirin",
+    "uk": "Або візьміть готовий план",
+    "de": "Oder einen Plan mitbringen",
+    "es": "O trae un plan ya hecho",
+    "es-MX": "O trae un plan ya hecho",
+    "fr": "Ou apporter un programme",
+    "pt-BR": "Ou traga um plano"
    },
    "seconds": {
     "en": 63.2,
@@ -98,7 +130,15 @@
    "title": {
     "en": "Walk it",
     "ru": "В путь",
-    "he": "יוצאים לדרך"
+    "he": "יוצאים לדרך",
+    "ar": "إلى الطريق",
+    "tr": "Yola çıkın",
+    "uk": "У дорогу",
+    "de": "Unterwegs",
+    "es": "En marcha",
+    "es-MX": "En marcha",
+    "fr": "En chemin",
+    "pt-BR": "Percorra o dia"
    },
    "seconds": {
     "en": 57.0,
@@ -121,7 +161,15 @@
    "title": {
     "en": "On your wrist",
     "ru": "На руке",
-    "he": "על היד"
+    "he": "על היד",
+    "ar": "على معصمك",
+    "tr": "Bileğinizde",
+    "uk": "На руці",
+    "de": "Am Handgelenk",
+    "es": "En la muñeca",
+    "es-MX": "En la muñeca",
+    "fr": "À votre poignet",
+    "pt-BR": "No seu pulso"
    },
    "seconds": {
     "en": 33.7,
@@ -143,7 +191,15 @@
    "title": {
     "en": "By car, and offline",
     "ru": "На машине и без сети",
-    "he": "ברכב ובלי רשת"
+    "he": "ברכב ובלי רשת",
+    "ar": "بالسيارة وبلا اتصال",
+    "tr": "Arabayla ve çevrimdışı",
+    "uk": "Машиною і без мережі",
+    "de": "Mit dem Auto und offline",
+    "es": "En coche y sin conexión",
+    "es-MX": "En auto y sin conexión",
+    "fr": "En voiture et hors ligne",
+    "pt-BR": "De carro e off-line"
    },
    "seconds": {
     "en": 45.0,
@@ -165,7 +221,15 @@
    "title": {
     "en": "Share it",
     "ru": "Поделитесь днём",
-    "he": "משתפים את היום"
+    "he": "משתפים את היום",
+    "ar": "مشاركة اليوم",
+    "tr": "Paylaşın",
+    "uk": "Поділіться днем",
+    "de": "Tag teilen",
+    "es": "Comparte el día",
+    "es-MX": "Comparte el día",
+    "fr": "Partager la journée",
+    "pt-BR": "Compartilhe"
    },
    "seconds": {
     "en": 57.7,
@@ -186,7 +250,15 @@
    "title": {
     "en": "Day complete",
     "ru": "День пройден",
-    "he": "היום הושלם"
+    "he": "היום הושלם",
+    "ar": "اكتمل اليوم",
+    "tr": "Gün tamamlandı",
+    "uk": "День пройдено",
+    "de": "Tag geschafft",
+    "es": "Día completado",
+    "es-MX": "Día completado",
+    "fr": "Journée terminée",
+    "pt-BR": "Dia concluído"
    },
    "seconds": {
     "en": 51.5,

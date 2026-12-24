@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="pt-BR" dir="ltr" data-auto="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Waythread: plano do dia e guia</title>
+<meta name="description" content="Um guia para um plano do dia já pronto, no iPhone e no Apple Watch.">
+<link rel="icon" href="../icon.png"><link rel="apple-touch-icon" href="../icon.png"><link rel="alternate" hreflang="en" href="../"><link rel="alternate" hreflang="ar" href="../ar/"><link rel="alternate" hreflang="de" href="../de/"><link rel="alternate" hreflang="es" href="../es/"><link rel="alternate" hreflang="fr" href="../fr/"><link rel="alternate" hreflang="he" href="../he/"><link rel="alternate" hreflang="pt-BR" href="../pt-BR/"><link rel="alternate" hreflang="ru" href="../ru/"><link rel="alternate" hreflang="tr" href="../tr/"><link rel="alternate" hreflang="uk" href="../uk/">
+<style>:root{color-scheme:light dark;--bg:#f4f8f7;--card:#fff;--ink:#18201f;--muted:#5b6866;--accent:#006b60;--line:#d8e3e0;--gold:#c8902e;--head:#0b3f3b;--pill:#006b60;--pillink:#fff}
+@media (prefers-color-scheme:dark){:root{--bg:#101614;--card:#18211f;--ink:#e7efed;--muted:#9aa9a6;--accent:#5fd0bf;--line:#26332f;--gold:#e0b25a;--head:#f1f7f5;--pill:#5fd0bf;--pillink:#0b1f1c}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+main{max-width:860px;margin:0 auto;padding:16px 16px 48px}
+h1,h2,h3{color:var(--head);line-height:1.2;letter-spacing:-.01em}
+h1{font-size:2.1rem;font-weight:800;margin:.2em 0}h2{font-size:1.4rem;font-weight:800;margin:1.8em 0 .5em}h3{font-size:1.1rem;margin:1.4em 0 .4em}
+a{color:var(--accent);overflow-wrap:anywhere}p,ul,ol{margin:.5em 0}ul,ol{padding-inline-start:1.3em}li{margin:.3em 0}
+code{font-size:.88em;background:var(--card);border:1px solid var(--line);border-radius:6px;padding:0 4px;overflow-wrap:anywhere}
+.top{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:8px}
+.nav{display:flex;flex-wrap:wrap;gap:4px 14px}.nav a{text-decoration:none;font-weight:600}.nav a[aria-current]{color:var(--ink)}
+.langs{position:relative;margin-inline-start:auto}.langs summary{cursor:pointer;font-size:.9rem;font-weight:600;border:1px solid var(--line);border-radius:999px;padding:4px 14px;list-style:none}.langs summary::-webkit-details-marker{display:none}.langs summary::after{content:"";display:inline-block;width:6px;height:6px;margin-inline-start:8px;border:solid var(--muted);border-width:0 2px 2px 0;transform:translateY(-3px) rotate(45deg)}
+.langs div{position:absolute;inset-inline-end:0;z-index:5;margin-top:6px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:6px;box-shadow:0 8px 24px #0003;min-width:190px}.langs a{display:block;padding:7px 12px;border-radius:9px;color:var(--ink);text-decoration:none}.langs a[aria-current]{background:var(--pill);color:var(--pillink);font-weight:700}
+html[lang=ar] :is(h1,h2,h3){letter-spacing:0}
+.pills{display:flex;gap:4px}.pills a{font-size:.9rem;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:3px 12px;text-decoration:none}
+.pills a[aria-current]{background:var(--pill);color:var(--pillink);border-color:var(--pill);font-weight:700}
+.hero{display:flex;gap:18px;align-items:center;margin:22px 0 10px}.hero img{width:104px;height:104px;border-radius:24px;flex:none}
+.tag{color:var(--muted);margin:0;font-size:1.1rem}
+.badge{display:inline-flex;align-items:center;gap:10px;background:#000;color:#fff;text-decoration:none;border-radius:12px;padding:9px 18px;margin:14px 0 4px;border:1px solid #555}
+.badge svg{width:22px;height:22px;fill:#fff}.badge b{font-size:1.05rem}.badge span{font-size:.8rem;background:var(--gold);color:#1b1306;border-radius:999px;padding:1px 9px;font-weight:700}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin-top:22px}
+.card{display:block;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px;text-decoration:none;color:var(--ink)}
+.card h3{margin:0 0 .3em;color:var(--accent)}.card p{margin:0;color:var(--muted);font-size:.95rem}
+.note{color:var(--muted);font-size:.93rem}
+.btn{display:inline-block;background:var(--pill);color:var(--pillink);font-weight:700;text-decoration:none;border-radius:999px;padding:11px 22px;margin:8px 0}
+.warn{border-inline-start:4px solid var(--gold);background:var(--card);padding:10px 14px;border-radius:8px}
+.toc{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 20px;margin:14px 0 24px}.toc ul{margin:6px 0}.toc li{margin:3px 0}
+.guide h2{margin-top:44px;padding-top:14px;border-top:1px solid var(--line)}
+figure{margin:18px 0;text-align:center}figure img{max-width:100%;height:auto;border-radius:28px;border:1px solid var(--line)}
+figure img.phone{width:340px}figure img.watch{width:211px;border-radius:44px}figcaption{color:var(--muted);font-size:.88rem;margin-top:6px}
+.miss{border:2px dashed var(--muted);padding:30px;color:var(--muted);border-radius:14px}
+html[data-dev=iphone] .dev:not([data-devs~=iphone]),html[data-dev=watch] .dev:not([data-devs~=watch]){display:none}
+html[data-dev=iphone] .pills a[data-d=iphone],html[data-dev=watch] .pills a[data-d=watch]{background:var(--pill);color:var(--pillink);border-color:var(--pill);font-weight:700}
+.faq p{margin:.9em 0}
+.film{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:10px;margin:14px 0 20px;max-width:560px}.film video{display:block;width:100%;aspect-ratio:16/9;border-radius:11px;background:#f3ecdf}
+.film p{display:flex;justify-content:space-between;gap:12px;margin:8px 6px 2px}.film span{color:var(--muted);font-variant-numeric:tabular-nums}
+.film ol{margin:6px 0 4px;font-size:.95rem}.film button{font:inherit;color:var(--accent);background:none;border:0;padding:4px 0;cursor:pointer;text-align:start}
+.film.whole{max-width:none}h2,h3,a.at{scroll-margin-top:12px}
+html.app .top,html.app footer{display:none}
+footer{margin-top:40px;padding-top:14px;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}
+@media (max-width:520px){h1{font-size:1.6rem}.hero img{width:76px;height:76px;border-radius:18px}figure img.phone{width:300px}}
+</style>
+</head>
+<body>
+<main>
+<div class="top"><nav class="nav"><a href="../pt-BR/" aria-current=page>Início</a><a href="../guide/pt-BR/">Guia</a><a href="../privacy-pt-BR.html">Privacidade</a><a href="../support-pt-BR.html">Suporte</a></nav><details class="langs"><summary>Português (Brasil)</summary><div><a href="../" hreflang="en" lang="en">English</a><a href="../ar/" hreflang="ar" lang="ar">العربية</a><a href="../de/" hreflang="de" lang="de">Deutsch</a><a href="../es/" hreflang="es" lang="es">Español</a><a href="../fr/" hreflang="fr" lang="fr">Français</a><a href="../he/" hreflang="he" lang="he">עברית</a><a href="../pt-BR/" hreflang="pt-BR" lang="pt-BR" aria-current=true>Português (Brasil)</a><a href="../ru/" hreflang="ru" lang="ru">Русский</a><a href="../tr/" hreflang="tr" lang="tr">Türkçe</a><a href="../uk/" hreflang="uk" lang="uk">Українська</a></div></details></div>
+<div class="hero"><picture><source srcset="../icon-dark.png" media="(prefers-color-scheme: dark)"><img src="../icon.png" alt="" width="104" height="104"></picture><div><h1>Waythread: plano do dia e guia</h1><p class="tag">Um guia para um plano do dia já pronto, no iPhone e no Apple Watch.</p></div></div><p><a class="badge" href="https://apps.apple.com/app/id6848511226"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.4 12.6c0-2.4 2-3.5 2-3.6-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.1-2.8.9-3.5.9s-1.8-.8-3-.8c-1.5 0-3 .9-3.8 2.3-1.6 2.8-.4 7 1.2 9.3.8 1.1 1.7 2.4 2.9 2.3 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.8-2.3.9-1.3 1.3-2.6 1.3-2.6s-2.5-1-2.5-3.7zM14.1 5.6c.6-.8 1.1-1.8 1-2.9-.9 0-2.1.6-2.7 1.4-.6.7-1.1 1.8-1 2.8 1 .1 2.1-.5 2.7-1.3z"/></svg><b>App Store</b><span>iPhone, Apple Watch</span></a></p><p>O Waythread guia você por um dia que já está planejado — pelo Claude, por um amigo, por um site ou por você. Ele mostra uma próxima parada de cada vez, guia a caminhada no mapa, passa o trecho de carro para o Waze, o Google Maps ou o Mapas da Apple e, em cada lugar, lembra o que levar e o que vale a pena ver. Com o Apple Watch, a seta da curva e os minutos até a próxima parada ficam no seu pulso, e o relógio dá um toque antes de cada curva. Sem conta, sem rastreamento: seus dias ficam no seu iPhone.</p><div class="cards"><a class="card" href="../guide/pt-BR/"><h3>Guia</h3><p>O guia completo, com capturas de tela do iPhone e do Apple Watch.</p></a><a class="card" href="../privacy-pt-BR.html"><h3>Privacidade</h3><p>O que fica no seu iPhone e o que vai para onde.</p></a><a class="card" href="../support-pt-BR.html"><h3>Suporte</h3><p>Perguntas frequentes e como relatar um problema.</p></a></div>
+<footer><p>Waythread · Igor Gorelik, 2026</p></footer>
+</main>
+<script>(function(){if(/[?&]app=1/.test(location.search)){document.documentElement.classList.add('app');document.documentElement.removeAttribute('data-auto')}var L=document.documentElement.lang,a=document.querySelectorAll('.langs a');
+for(var i=0;i<a.length;i++)a[i].addEventListener('click',function(){try{localStorage.setItem('lang',this.getAttribute('hreflang'))}catch(e){}});
+var auto=document.documentElement.getAttribute('data-auto');if(!auto||L!=='en')return;var s=null;try{s=localStorage.getItem('lang')}catch(e){}
+var n=(navigator.language||'en').slice(0,2).toLowerCase();if(n==='iw')n='he';if(n==='pt')n='pt-BR';var w=s||n;
+if(w!=='en'){for(var j=0;j<a.length;j++)if(a[j].getAttribute('hreflang')===w){location.replace(a[j].href+location.hash);return}}})();</script>
+</body>
+</html>
