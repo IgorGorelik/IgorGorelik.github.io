@@ -1,0 +1,3 @@
+Way (from Playfair Display): Copyright 2017 The Playfair Display Project Authors (https://github.com/clauseggers/Playfair-Display)
+WayHeb (from Frank Ruhl Libre): Copyright 2020 The Frank Ruhl Libre Project Authors (https://github.com/fontef/frankruhllibre)
+Cut down to the letters of the site and renamed. Licensed under the SIL Open Font License, Version 1.1: https://openfontlicense.org
