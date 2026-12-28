@@ -6,6 +6,12 @@
   const keep = (k, v) => { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch { return null; } };
   if (new URLSearchParams(location.search).get('app')) root.classList.add('app');
 
+  // Кнопка под устройство: App Store или файл для Android; на другом компьютере остаются обе.
+  const ua = navigator.userAgent, mine = /Android/i.test(ua) ? 'android' : /iPhone|iPad|iPod|Macintosh/.test(ua) ? 'apple' : '';
+  if (mine) $$('[data-for]').forEach(x => x.hidden = x.dataset.for !== mine);
+  // Метки «Скоро» — про версию в App Store, на Android они неверны.
+  if (mine === 'android' && $('[data-for=android]')) root.classList.add('droid');
+
   // Другой язык страницы предлагается, а не навязывается.
   const bar = $('.suggest'), langs = $$('#langs a');
   if (!keep('lang')) {

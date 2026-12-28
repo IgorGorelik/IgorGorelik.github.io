@@ -22,9 +22,10 @@ a{color:var(--teal);overflow-wrap:anywhere}
 .pill{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:8px 26px;border-radius:26px;background:var(--teal);color:var(--on);font-weight:650;text-decoration:none;line-height:1.2}
 .pill svg{width:22px;height:22px;flex:none}
 .pill.gold{background:#e9b850;color:#1b1406}
+.get{display:flex;flex-wrap:wrap;gap:18px 34px}.end .get{justify-content:center}.get small{display:block;margin-top:12px}.get small a{color:inherit}html:not(.droid) .droid-only{display:none}
 .pill.small{min-height:44px;padding:6px 20px;font-size:16px;white-space:nowrap}
 [data-mark]::after{content:attr(data-mark);display:inline-block;vertical-align:.18em;margin-inline-start:.6em;padding:.25em .7em;border-radius:1em;background:light-dark(#fbeccb,#3a2f14);color:light-dark(#6d4608,#f3cd7c);font:650 12.5px/1.2 system-ui,sans-serif;letter-spacing:0;white-space:nowrap}
-html.app [data-mark]::after,html.app .ahead{display:none}
+html.droid [data-mark]::after,html.droid .applang,html.app [data-mark]::after,html.app .ahead{display:none}
 .applang{font-size:15px;color:var(--mut);padding:12px max(5vw,18px);text-align:center}.applang b{font-weight:650}
 .suggest{display:flex;justify-content:center;align-items:center;gap:8px;background:var(--soft);padding:4px 12px}.suggest button{font:24px/1 system-ui;width:44px;height:44px;border:0;background:none;color:var(--mut);cursor:pointer}
 
@@ -158,3 +159,4 @@ html[data-dev=iphone] .dev:not([data-devs~=iphone]),html[data-dev=watch] .dev:no
 @media(max-width:360px){.top .pill.small{display:none}}
 .logo svg{flex:none}.top>*{flex-shrink:0}
 @media(max-width:430px){:is(:lang(uk),:lang(fr)) .top .pill.small{padding:6px 10px}:lang(uk) .top .pill.small{display:none}}
+.plain .plat{font-size:1.35rem;font-weight:700;margin:0 0 8px}.plain .ask h3{margin:1.6em 0 .2em}.plain div[data-for]:not([hidden])+div[data-for] .plat{margin-top:72px;padding-top:40px;border-top:1px solid currentColor}
