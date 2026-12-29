@@ -26,7 +26,7 @@
     }
   }
   langs.forEach(a => a.addEventListener('click', () => { keep('lang', a.lang); if (location.hash) a.hash = location.hash; }));
-  document.addEventListener('click', e => $$('.top details[open]').forEach(d => d.contains(e.target) || (d.open = false)));
+  document.addEventListener('click', e => $$('.top details[open]').forEach(d => d.contains(e.target) && !e.target.closest('a[href^="#"]') || (d.open = false)));
   addEventListener('keydown', e => e.key === 'Escape' && $$('.top details[open]').forEach(d => d.open = false));
 
   const dash = (p, len) => { p.style.strokeDasharray = len; p.style.strokeDashoffset = len; };
@@ -160,6 +160,7 @@
       const id = decodeURIComponent(location.hash.slice(1)), x = id ? document.getElementById(id) : null;
       if (ok(id)) set(id, true);
       if (x?.closest('.chap')) return reach(x);
+      if (id === 'apps') return x.scrollIntoView({ behavior: 'instant' });   // полка: открытая глава остаётся
       clear(); open(null); scrollTo({ top: 0, behavior: 'instant' });
     };
     // Поиск до абзаца. Окончание длинного слова открыто: «размер шрифта» находит «размера шрифта».
