@@ -198,10 +198,10 @@
   // Праздники языка и страны посетителя: FestiveKit. В обычный день ничего нет.
   addEventListener('DOMContentLoaded', () => {
     if (!window.Festive || !sea) return;
-    const fest = Festive.start({ hero: $('.hold', sea), caps: '.pill', words: '.say', dark: true, holiday: new URLSearchParams(location.search).get('holiday') || undefined });
+    const fest = Festive.start({ hero: $('.hold', sea), caps: '.pill', words: '.say', dark: true, page: '.thread > .in, .try > *, .start > *, .quiet > *, .ask > *, .end > *, .apps > *, footer > *', holiday: new URLSearchParams(location.search).get('holiday') || undefined });
     if (!fest.holiday) return;
     const b = document.createElement('button'); b.type = 'button'; b.className = 'fest'; b.setAttribute('role', 'switch'); b.textContent = fest.label;
-    const show = () => b.setAttribute('aria-checked', fest.on); b.onclick = () => { fest.toggle(); show(); }; show();
+    const show = () => { b.setAttribute('aria-checked', fest.on); root.classList.toggle('party', fest.on); }; b.onclick = () => { fest.toggle(); show(); }; show();
     $('.more div').append(b); const c = b.cloneNode(true); c.onclick = () => { b.click(); c.setAttribute('aria-checked', fest.on); }; $('.top nav').append(c);
   });
 }
