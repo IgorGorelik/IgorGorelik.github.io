@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<title>Waythread</title>
+<link rel="icon" href="../icon.png">
+<style>
+  :root { color-scheme: light dark; --bg:#f4f8f7; --fg:#18201f; --muted:#5b6866; --accent:#006b60; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#101614; --fg:#e7efed; --muted:#9aa9a6; --accent:#5fd0bf; } }
+  body { margin:0; min-height:100vh; display:flex; align-items:center; justify-content:center; background:var(--bg);
+         color:var(--fg); font:17px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width:22rem; padding:2rem 1.5rem; text-align:center; }
+  h1 { font-size:1.6rem; margin:0 0 .5rem; }
+  p { color:var(--muted); margin:0 0 1.75rem; }
+  a.btn { display:inline-block; padding:.9rem 1.8rem; border-radius:999px; background:var(--accent); color:var(--bg);
+          text-decoration:none; font-weight:600; }
+  img { width:72px; height:72px; border-radius:17px; margin-bottom:1rem; }
+  p.s { font-size:.9rem; margin:1.5rem 0 0; }
+  a.q { color:var(--accent); font-weight:600; }
+  [hidden] { display:none !important; }
+</style>
+</head>
+<body>
+<main>
+  <img src="../icon.png" alt="">
+  <h1 id="t">Waythread</h1>
+  <p id="m"></p>
+  <a class="btn" id="b" href="#"></a>
+  <p class="s"><a class="q" id="g" href="../"></a></p>
+  <p class="s" id="n"></p>
+  <p class="s" id="i"></p>
+</main>
+<script>
+  // An invitation to a shared walk: …/together/#1.<secret>. What follows # never leaves the phone: browsers do not
+  // send it, and this page loads nothing but its own icon. With the app installed Android opens the app instead.
+  var words = {
+    "ru": [
+        "Вас зовут на прогулку",
+        "Общий день открывается в приложении «Нить»: когда кто-то отметит точку, это увидят все.",
+        "Открыть в Нити",
+        "Нити ещё нет",
+        "Поставьте приложение, вернитесь к сообщению и откройте ссылку ещё раз.",
+        "Ссылка пришла не целиком. Попросите прислать её ещё раз.",
+        "Идёт пробная версия для Android. На iPhone функция появится в одном из следующих обновлений."
+    ],
+    "en": [
+        "You’re invited on a walk",
+        "The shared day opens in the Waythread app: when someone checks in at a stop, everyone sees it.",
+        "Open in Waythread",
+        "Get Waythread",
+        "Install the app, go back to the message and open the link again.",
+        "The link didn’t arrive whole. Ask for it to be sent again.",
+        "This is a trial on Android. It will come to iPhone in one of the next updates."
+    ],
+    "he": [
+        "הזמינו אתכם לטיול",
+        "היום המשותף נפתח באפליקציה ״חוט״: כשמישהו מסמן שהגעתם לתחנה, כולם רואים.",
+        "לפתוח בחוט",
+        "עוד אין לי את חוט",
+        "התקינו את האפליקציה, חזרו להודעה ופתחו את הקישור שוב.",
+        "הקישור לא הגיע בשלמותו. בקשו שישלחו אותו שוב.",
+        "זו גרסת ניסיון ל־Android. ב־iPhone האפשרות תגיע באחד העדכונים הקרובים."
+    ],
+    "uk": [
+        "Вас кличуть на прогулянку",
+        "Спільний день відкривається в застосунку Waythread: коли хтось позначить зупинку, це побачать усі.",
+        "Відкрити у Waythread",
+        "Waythread ще немає",
+        "Встановіть застосунок, поверніться до повідомлення й відкрийте посилання ще раз.",
+        "Посилання надійшло не повністю. Попросіть надіслати його ще раз.",
+        "Це пробна версія для Android. На iPhone функція з’явиться в одному з наступних оновлень."
+    ],
+    "de": [
+        "Du bist zu einem Spaziergang eingeladen",
+        "Der gemeinsame Tag öffnet sich in der App Waythread: Hakt jemand einen Halt ab, sehen es alle.",
+        "In Waythread öffnen",
+        "Waythread laden",
+        "Installiere die App, geh zurück zur Nachricht und öffne den Link noch einmal.",
+        "Der Link ist nicht vollständig angekommen. Bitte lass ihn dir noch einmal schicken.",
+        "Das ist ein Test auf Android. Aufs iPhone kommt die Funktion mit einem der nächsten Updates."
+    ],
+    "es": [
+        "Te invitan a un paseo",
+        "El día compartido se abre en la app Waythread: cuando alguien marca una parada, lo ven todos.",
+        "Abrir en Waythread",
+        "Obtener Waythread",
+        "Instala la app, vuelve al mensaje y abre el enlace otra vez.",
+        "El enlace no ha llegado entero. Pide que te lo envíen de nuevo.",
+        "Es una prueba en Android. Al iPhone llegará en una de las próximas actualizaciones."
+    ],
+    "fr": [
+        "On vous invite en balade",
+        "La journée partagée s’ouvre dans l’app Waythread : quand quelqu’un coche une étape, tout le monde le voit.",
+        "Ouvrir dans Waythread",
+        "Obtenir Waythread",
+        "Installez l’app, revenez au message et ouvrez de nouveau le lien.",
+        "Le lien est arrivé incomplet. Demandez qu’on vous le renvoie.",
+        "C’est un essai sur Android. La fonction arrivera sur iPhone dans une prochaine mise à jour."
+    ],
+    "pt-BR": [
+        "Convidaram você para um passeio",
+        "O dia compartilhado abre no app Waythread: quando alguém marca uma parada, todos veem.",
+        "Abrir no Waythread",
+        "Baixar o Waythread",
+        "Instale o app, volte à mensagem e abra o link de novo.",
+        "O link não chegou inteiro. Peça para enviarem de novo.",
+        "É um teste no Android. No iPhone, a função chegará em uma das próximas atualizações."
+    ],
+    "ar": [
+        "أنت مدعو إلى جولة",
+        "يُفتح اليوم المشترك في تطبيق Waythread: عندما يضع أحدهم علامة عند محطة يراها الجميع.",
+        "فتح في Waythread",
+        "الحصول على Waythread",
+        "ثبّت التطبيق ثم ارجع إلى الرسالة وافتح الرابط مرة أخرى.",
+        "لم يصل الرابط كاملًا. اطلب إرساله مرة أخرى.",
+        "هذه نسخة تجريبية على Android. وستصل الميزة إلى iPhone في أحد التحديثات القادمة."
+    ],
+    "tr": [
+        "Bir yürüyüşe davetlisiniz",
+        "Ortak gün Waythread uygulamasında açılır: biri durağı işaretleyince herkes görür.",
+        "Waythread’de aç",
+        "Waythread’i indir",
+        "Uygulamayı yükleyin, mesaja dönüp bağlantıyı yeniden açın.",
+        "Bağlantı eksik geldi. Yeniden gönderilmesini isteyin.",
+        "Bu, Android için bir deneme sürümü. Özellik iPhone’a sonraki güncellemelerden biriyle gelecek."
+    ]
+};
+  function find() {
+    var all = navigator.languages || [navigator.language || "en"];
+    for (var i = 0; i < all.length; i++) {
+      var two = all[i].slice(0, 2).replace("iw", "he"), l = two === "pt" ? "pt-BR" : two;
+      if (words[l]) return l;
+    }
+    return "en";
+  }
+  function show() {
+    var lang = find(), w = words[lang], key = (/^#1\.([\w-]{43})$/.exec(location.hash) || [])[1];
+    var el = function (id) { return document.getElementById(id); };
+    document.documentElement.lang = lang;
+    document.documentElement.dir = lang === "he" || lang === "ar" ? "rtl" : "ltr";
+    el("t").textContent = w[0];
+    el("m").textContent = key ? w[1] : w[5];
+    el("b").hidden = !key;
+    el("b").textContent = w[2];
+    if (key) el("b").href = "waythread://together/waythread-app/together/#1." + key;
+    el("g").textContent = w[3];
+    el("g").href = lang === "en" ? "../" : "../" + lang + "/";
+    el("n").textContent = w[4];
+    el("i").textContent = w[6];
+    el("i").hidden = !/iPhone|iPad|Macintosh/.test(navigator.userAgent);
+  }
+  show();
+  window.addEventListener("hashchange", show);
+</script>
+</body>
+</html>
